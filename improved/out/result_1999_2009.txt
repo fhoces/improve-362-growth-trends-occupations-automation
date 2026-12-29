@@ -1,0 +1,10 @@
+settings: SOC_GROUP_RULE=soc2018_group ALL_OCC=total_row_or_major_sum
+All occupations: 127274.0 -> 130647.6 thousand, percent change 2.65
+Panel A subtotal: 10429.2 -> 11514.0 thousand, percent change 10.40
+Panel B subtotal: 15201.1 -> 16287.8 thousand, percent change 7.15
+all occupations: 2009: sum of major rows / row 00-0000 - 1 = 0.0000 percent
+all occupations: 1999: no row 00-0000; all occupations = sum of 22 major rows
+all occupations: sensitivity, sum_detailed_common (700 codes): percent change 4.54
+all occupations: after the miss: sum of all detailed rows: 118253.4 -> 130647.7 thousand, percent change 10.48
+broad-row fallback (BROAD_FALLBACK=True): 1999: ['27-3021', '27-3022'] taken from the broad row 27-3020 (News analysts, reporters, journalists)
+Panel A minus all occupations: 7.75 percentage points

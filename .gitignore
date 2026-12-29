@@ -1,0 +1,11 @@
+__pycache__/
+*.pdf
+*.zip
+*.xls
+*.xlsx
+*.html
+improved/inputs/article/
+improved/inputs/oews/
+improved/inputs/crosswalk/
+improved/inputs/ep/
+venv/

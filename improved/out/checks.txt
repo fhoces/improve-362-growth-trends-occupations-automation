@@ -1,0 +1,14 @@
+result	check	ours	target
+PASS	run on made-up files	ran	ran
+PASS	panel A percent change, ours vs independent	17.86	17.86
+PASS	panel B percent change, ours vs independent	13.49	13.49
+PASS	all occupations, ours vs independent	9.99	9.99
+PASS	step on printed levels, panel A 1999-2009	10.4	10.4
+PASS	step on printed levels, all occupations 1999-2009	10.5	10.5
+PASS	planted error caught: wrong filter: printed code only (no SOC 2018 merge)	A 19.01, B 12.51, all 9.99	A 17.86, B 13.49, all 9.99
+PASS	planted error caught: wrong aggregation: mean of occupation growth rates	A 14.22, B 12.42, all 9.99	A 17.86, B 13.49, all 9.99
+PASS	planted error caught: wrong merge key: SOC 2010 codes looked up directly in SOC 2000 files	stopped	A 17.86, B 13.49, all 9.99
+PASS	planted error caught: years swapped	A -15.15, B -11.89, all -9.08	A 17.86, B 13.49, all 9.99
+PASS	planted error caught: broad-row fallback switched off (1999 27-3020)	stopped	A 17.86, B 13.49, all 9.99
+PASS	planted error caught: all occupations in 1999 from the detailed rows instead of the major rows	A 17.86, B 13.49, all 18.18	A 17.86, B 13.49, all 9.99
+PASS	planted error caught: 2009 file read for both years	A 0.00, B 0.00, all 0.00	A 17.86, B 13.49, all 9.99
