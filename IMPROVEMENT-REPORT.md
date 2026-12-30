@@ -5,8 +5,8 @@
 | Study | Growth trends for selected occupations considered at risk from automation |
 | Authors | Michael J. Handel, 2022 |
 | Version used | Monthly Labor Review, July 2022, web article, https://doi.org/10.21916/mlr.2022.21 |
-| Census score before | 3 of 7: method described with no materials; the author published no code or data; how occupation codes of 2000, 2010 and 2018 were matched is not stated |
-| Census score after | 6 of 7: code written by the census project from the article, run on the agency's public files; panel A matches; the all-occupations row matches only in a form chosen after the frozen form missed; mark "form chosen after the miss" |
+| Census score before | 2 of 6: method described with no materials; the author published no code or data; how occupation codes of 2000, 2010 and 2018 were matched is not stated |
+| Census score after | 5 of 6: code written by the census project from the article, run on the agency's public files; panel A matches; the all-occupations row matches only in a form chosen after the frozen form missed; mark "form chosen after the miss" |
 | Date | 28 December 2026 (code); 29 December 2026 (run on the agency's files, second check) |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 5.11 dollars at API list prices: 2.60 for the searches, the code and its checks and 2.51 for the second check and this repository |
@@ -35,7 +35,7 @@ On the agency's files (fetched in a browser on 29 December 2026), the first runs
 | All occupations, detailed rows present in both years | 117,723.1 | 123,073.2 | 4.54 | as above |
 | Panel B (side number) | 15,201.1 | 16,287.8 | 7.15 | 15,123.0; 16,197.9; 7.1 |
 
-The rule fixed before the run asks for panel A, the all-occupations row and the sign of their difference together. Panel A matches. The frozen all-occupations form misses (its 1999 level is 7.7 percent above the printed one), and the difference is +7.75 points, not negative. The sum of the detailed rows gives every printed number (10.5, both levels within 0.05 percent, the sign), and no other usual reading does; under the project's rule a form found after a miss raises the level from 5 to 6 with the mark "form chosen after the miss". In the 1999 file the major rows exceed the detailed rows by 9,020.6 thousand jobs, the residual "all other" occupations the file does not print (its own note says so); in 2009 the gap is zero.
+The rule fixed before the run asks for panel A, the all-occupations row and the sign of their difference together. Panel A matches. The frozen all-occupations form misses (its 1999 level is 7.7 percent above the printed one), and the difference is +7.75 points, not negative. The sum of the detailed rows gives every printed number (10.5, both levels within 0.05 percent, the sign), and no other usual reading does; under the project's rule a form found after a miss raises the level from 4 to 5 with the mark "form chosen after the miss". In the 1999 file the major rows exceed the detailed rows by 9,020.6 thousand jobs, the residual "all other" occupations the file does not print (its own note says so); in 2009 the gap is zero.
 
 Panel B: our 23-2011 adds 23-2092 through the crosswalk, which the printed rows do not do; without it our panel B equals the sum of the printed rows (15,175.1 and 16,255.3), which lie 52.1 and 57.4 thousand above the printed subtotals. Both forms give 7.1.
 
