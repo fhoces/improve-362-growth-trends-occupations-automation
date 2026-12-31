@@ -4,6 +4,8 @@ Monthly Labor Review, U.S. Bureau of Labor Statistics, July 2022, https://doi.or
 
 **What was improved, and how it was checked: see the report, [IMPROVEMENT-REPORT.md](IMPROVEMENT-REPORT.md).**
 
+**Level since 31 December 2026.** The study as published: 2 of 6. With this improvement: 3 of 6. The level with this improvement went from 5 to 3: the article compares three periods, and this code computes the first one only, which cannot carry the score. See the note of that date at the end of the report.
+
 This repository holds one improvement made by the census of quantitative analyses of AI and the US economy: Python code, written from the article
 by the census project, that rebuilds the 1999 to 2009 column of Tables 2 and 3 from the agency's public employment files, with tests on made-up
 files. Everything is in `improved/`. It holds none of the article's text and no input data.
